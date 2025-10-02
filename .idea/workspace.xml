@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="deb6be72-fb05-4e58-9f69-c54601f48d25" name="Changes" comment="" />
+    <list default="true" id="deb6be72-fb05-4e58-9f69-c54601f48d25" name="Changes" comment="add tests for the todo app">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -16,31 +19,61 @@
     </projectState>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="SET_USER_NAME_GLOBALLY" value="false" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;krakozyabra5&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/krakozyabra5/todo-app_gradle.git&quot;,
+    &quot;accountId&quot;: &quot;26caf777-746b-428d-b7db-77788fe1e1df&quot;
+  }
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4
 }</component>
   <component name="ProjectId" id="33BQorcxzmFhU6c1HUnvdbmZeX1" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Downloaded.Files.Path.Enabled": "false",
+    "Gradle.Build todo-app-gradle.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "git-widget-placeholder": "master",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "feat/todo-app-implementation",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "G:/Инструментальные средства разработки программного обеспечения/ПР 2 Организация проекта с системой контроля версий и CI-CD/todo-app_gradle",
+    "last_opened_file_path": "G:/Инструментальные средства разработки программного обеспечения/ПР 2 Организация проекта с системой контроля версий и CI-CD/todo-app-gradle",
     "onboarding.tips.debug.path": "G:/Инструментальные средства разработки программного обеспечения/ПР 2 Организация проекта с системой контроля версий и CI-CD/todo-app_gradle/src/main/java/org/example/Main.java",
-    "settings.editor.selected.configurable": "settings.sync"
+    "settings.editor.selected.configurable": "reference.settingsdialog.project.gradle"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="G:\Инструментальные средства разработки программного обеспечения\ПР 2 Организация проекта с системой контроля версий и CI-CD\todo-app_gradle\src\main\java\org\example" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="" />
     </key>
   </component>
   <component name="TaskManager">
@@ -51,11 +84,22 @@
       <option name="presentableId" value="Default" />
       <updated>1758788167538</updated>
     </task>
+    <task id="LOCAL-00001" summary="add tests for the todo app">
+      <option name="closed" value="true" />
+      <created>1758789316476</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1758789316476</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <ignored-roots>
       <path value="$PROJECT_DIR$" />
     </ignored-roots>
+    <MESSAGE value="add tests for the todo app" />
+    <option name="LAST_COMMIT_MESSAGE" value="add tests for the todo app" />
   </component>
 </project>
